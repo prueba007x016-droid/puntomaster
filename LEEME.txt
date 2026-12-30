@@ -1,0 +1,75 @@
+PUNTO MASTER · SITIO WEB
+=======================
+Tu Punto de Venta, en las Mejores Manos
+
+Este folder contiene la página web completa y lista para publicar. Es un sitio
+estático (solo HTML, CSS, JavaScript e imágenes): no necesita base de datos,
+PHP ni servidor especial. Se puede subir tal cual a cualquier hosting.
+
+ARCHIVOS
+--------
+index.html          Página completa (todo el contenido).
+css/styles.css      Diseño y estilos (colores del logo: azul marino y naranja).
+js/config.js        Datos editables: WhatsApp, correo, cobertura, horario, precio.
+js/main.js          Funciones: botones de WhatsApp, menú móvil, galería, formulario.
+img/                Logo, iconos, fotos de equipos y flyers de promociones.
+site.webmanifest    Datos para instalar la página como app en el celular.
+robots.txt          Permite que Google indexe la página.
+
+CÓMO CAMBIAR TUS DATOS
+----------------------
+Abre "js/config.js" con el Bloc de notas y edita:
+  telefono         Número de WhatsApp con código de país, solo dígitos (52 + 10 dígitos).
+  telefonoVisible  Cómo se muestra el número en la página.
+  email            Correo de contacto principal.
+  email2           Segundo correo de contacto.
+  ciudad           Zona de cobertura.
+  horario          Horario de atención.
+  precio / moneda  Precio del paquete vigente.
+Guarda los cambios y vuelve a subir el archivo. Los enlaces de WhatsApp, el
+correo y los textos de precio se actualizan solos en toda la página.
+
+NOTA SOBRE PRECIOS
+------------------
+El precio vigente del Paquete Completo es $4,700 MXN (anuncio principal).
+Los demás flyers (Kit Touch $9,600, Báscula y Bixolon $7,300, Lector
+inalámbrico $6,400, Paquete $4,900 y Buen Fin $4,200) son promociones ya
+publicadas que se muestran como referencia, con un aviso visible de que los
+precios pueden cambiar y se confirman por WhatsApp.
+
+CÓMO PUBLICARLA (OPCIONES GRATUITAS O ECONÓMICAS)
+------------------------------------------------
+Opción A · Netlify Drop (la más rápida, sin conocimientos técnicos)
+  1. Entra a https://app.netlify.com/drop
+  2. Arrastra este folder completo (puntomaster_web) a la ventana.
+  3. Te da una dirección provisional tipo "algo.netlify.app" y desde el panel
+     puedes conectar tu dominio propio.
+
+Opción B · Cloudflare Pages
+  1. Entra a https://dash.cloudflare.com  →  Workers & Pages  →  Create  →  Pages.
+  2. Elige "Upload assets" (subir archivos) y sube el contenido de este folder.
+  3. Conecta tu dominio en la sección de dominios.
+
+Opción C · Hosting con cPanel (Hostinger, BanaHosting, etc.)
+  1. Sube el contenido de este folder a la carpeta "public_html".
+  2. La página queda visible en tu dominio; no borres index.html.
+
+DOMINIO
+-------
+El dominio se compra aparte (por ejemplo en Cloudflare Registrar, Porkbun o
+Spaceship) y se apunta al hosting. Un .com suele costar entre 10 y 15 USD al año.
+
+ANTES DE PUBLICAR
+-----------------
+1. Confirma que el WhatsApp 221 590 6749 y los correos
+   sistemasycomputo2026@gmail.com y venux016vidaje@gmail.com son los correctos.
+2. Revisa en tu celular: botón de WhatsApp, menú, fotos ampliadas y formulario.
+3. Si un día cambias el precio del paquete, actualiza js/config.js Y el texto
+   del anuncio si haces un flyer nuevo.
+4. Opcional: agrega una imagen "og:image" con URL completa al publicar, para
+   que el enlace se vea con vista previa al compartirlo en WhatsApp o Facebook.
+
+CRÉDITOS DE IMÁGENES
+--------------------
+Todas las fotos, flyers, logo e icono fueron proporcionados por el titular de
+Punto Master. Las imágenes están optimizadas para web (peso ligero).
